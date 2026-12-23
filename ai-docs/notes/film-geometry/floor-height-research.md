@@ -9,7 +9,7 @@ Yes, in principle, with conditions. Nothing in the movement or pathing code assu
 ## Sources
 
 - Decompile: `ilspycmd -p` of `D:/SteamLibrary/steamapps/common/Madness Project Nexus 2/Madness Project Nexus_Data/Managed/Assembly-CSharp.dll` (owner's install, 2026-11-16) into the session scratchpad (not kept, never publish). Re-run with `madnesswright/skills/madnesswright-modtools/scripts/decomp.py decompile`.
-- SceneTools project: `D:/m4bwa/Claude/Projects/Ai/MPN_SceneTools` (path from `madnesswright-lab/nexus/rebuild.sh`), `Assets/Code/SceneObjs/*.cs`, `Assets/Scenes/SamplePlayground_PG.unity`, `SampleSiegeArena.unity`.
+- SceneTools project: `../MPN_SceneTools` (path from `madnesswright-lab/nexus/rebuild.sh`), `Assets/Code/SceneObjs/*.cs`, `Assets/Scenes/SamplePlayground_PG.unity`, `SampleSiegeArena.unity`.
 - madnesswright-scenes `references/scenetools-rules.md` (layer list from the official SceneTools docs: "Interactive (12) blocks standing characters only: invisible stair ramps"; "PathBlock (25) blocks only AI pathing and waypoint links: cliff edges") and SKILL.md ("Stairs need an invisible Interactive-layer ramp").
 
 ## 1. Player and NPC ground check (same code for both)
